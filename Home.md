@@ -266,7 +266,7 @@ MIT License - see [LICENSE](https://github.com/JericoFX/solid7/blob/main/LICENSE
 <div style="text-align: center; margin-top: 40px; padding: 20px; background: #f0f0f0; border: 1px solid #ccc;">
   <strong>🚀 Ready to build nostalgic interfaces?</strong><br>
   <a href="https://github.com/JericoFX/solid7" style="margin: 0 10px;">Download</a> |
-  <a href="demo" style="margin: 0 10px;">Live Demo</a> |
+  <a href="https://jericofx.github.io/solid7/" style="margin: 0 10px;">Live Demo</a> |
   <a href="components" style="margin: 0 10px;">View Components</a> |
   <a href="examples" style="margin: 0 10px;">See Examples</a>
 </div>
